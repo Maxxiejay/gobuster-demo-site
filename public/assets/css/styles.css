@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, Arial, sans-serif; line-height: 1.5; margin: 0; }
+header, footer { padding: 1rem; background: #f3f3f3; }
+nav a { margin-right: 1rem; }
+main { padding: 1rem; }
+code, pre { background: #f7f7f7; padding: .2rem .4rem; border-radius: 4px; }

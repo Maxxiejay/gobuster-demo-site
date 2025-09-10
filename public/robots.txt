@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin
+Disallow: /secret
+Disallow: /uploads
+Disallow: /.git
+Disallow: /backup.zip
+# Be nice to our server, ok?
+Sitemap: /sitemap.xml
